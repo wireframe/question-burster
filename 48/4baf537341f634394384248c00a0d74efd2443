@@ -1,0 +1,25 @@
+README.md
+  s_d5eda16d3b1efe::t_8e586c33e01f4a 77-78
+server/index.test.ts
+  s_d5eda16d3b1efe::t_984760f654b5d1 1-61
+server/index.ts
+  s_d5eda16d3b1efe::t_e82203ef1ddd99 8-10,16-17
+vite.config.ts
+  s_d5eda16d3b1efe::t_738c9bfb856aef 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "484baf537341f634394384248c00a0d74efd2443",
+  "prompts": {},
+  "sessions": {
+    "s_d5eda16d3b1efe": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2bd3e-ca8e-70af-9688-f666ab7a3fbc",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Ryan Sonnek <ryan.sonnek@gmail.com>"
+    }
+  }
+}
