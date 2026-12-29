@@ -74,6 +74,8 @@ The server will not start without `ANTHROPIC_API_KEY` in `.env`.
 
 Sessions are saved to SQLite, so they survive a server restart.
 
+Both servers accept connections from this computer only, so people on other devices can't join.
+
 ## Related Documents
 
 - [Decisions](docs/plans/2026-10-20-question-burst-app/decisions.md)
